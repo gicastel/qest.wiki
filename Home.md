@@ -61,7 +61,7 @@ docker run --rm -t \
     ghcr.io/geims83/qest:bundle
 ``` 
 ## Samples
-See [Samples](Samples.md).
+See [[Samples]].
 
 ## YAML test definition
-See [the docs](YamlFormat.md).
+See [[the docs|YamlFormat.md]].
