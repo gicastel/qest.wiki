@@ -1,5 +1,3 @@
-# YAML test definition
-
 You can find a blank YAML file [here](blankTest.yml).
 
 ## Full Definition with placeholders
