@@ -1,5 +1,3 @@
-# Welcome to the qest wiki!
-
 ## What is qest?
 A simple, cross platform, command line tool to test MSSQL procedures without the needs of a SSDT project or custom procedures / assemblies.
 
