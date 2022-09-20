@@ -1,0 +1,31 @@
+- name: 
+  variables:
+  before:
+  - type: 
+    values:
+      - 
+  steps:
+    - name:
+      command:
+        commandText:
+        parameters:
+      results:
+        resultSets:
+        - name:
+          rowNumber:
+          columns:
+          - name:
+            type:
+        outputParameters:
+        - name:
+          type:
+          value:
+        returnCode:
+      asserts:
+        - sqlQuery:
+          scalarType:
+          scalarValue:
+  after:
+  - type: 
+    values:
+    - 
