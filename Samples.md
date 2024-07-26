@@ -9,7 +9,7 @@ Go to the root folder of the project and run:
 ```
 docker build -f bundle.dockerfile . -t qest:bundle
 ```
-Then, switch ti the `samples` folder and run:
+Then, switch to the `samples` folder and run:
 ```
 docker build . -t qestsamples
 docker run --rm -t qestsamples
